@@ -1,0 +1,8 @@
+<h2>Chi tiết món ăn</h2>
+
+<p>Tên: <span th:text="${food.name}"></span></p>
+<p>Danh mục: <span th:text="${food.category}"></span></p>
+<p>Giá: <span th:text="${food.price}"></span></p>
+<p>Đường dẫn: <span th:text="${food.imagePath}"></span></p>
+
+<img th:src="'file:///' + ${food.imagePath}" width="200"/>
